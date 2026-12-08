@@ -4,55 +4,92 @@
 <body><main>
 <nav><a href="https://crosswardchallengegenz.github.io">Home</a><a href="index.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="https://crosswardchallengegenz.github.io/Support/">Support</a></nav>
 <h1>Privacy Policy</h1>
-<p class="muted">Crossword Challenge Gen Z · Effective date: October 15, 2026 · Last updated: October 15, 2026</p>
+<p class="muted">Crossword Challenge Gen Z · Effective date: October 15, 2026 · Last updated: December 8, 2026</p>
 
 <div class="card">
-<p><strong>Short version:</strong> your game progress stays on your phone. We do not run our own servers and we never sell your data. Some data is processed by Google (Firebase, AdMob) and Unity to run leaderboards, analytics, crash reports and ads.</p>
+<p><strong>Short version:</strong> your game progress stays on your phone. We do not run our own servers and we never sell your data for money. Some data is processed by Google (Firebase, AdMob) and Unity to run leaderboards, analytics, crash reports and ads. You can change your ad choices at any time in <strong>Settings → Privacy choices</strong> (where available) and in your device settings – see <a href="#choices">section 5</a> and, for US residents, <a href="#us-rights">section 10</a>.</p>
 </div>
 
-<h2>1. Who we are</h2>
+<h2 id="who">1. Who we are</h2>
 <p>Crossword Challenge Gen Z ("the App") is developed and published by Paweł Grzejszczak, an independent developer based in Poland ("we", "us"). We are the data controller for the purposes of the EU General Data Protection Regulation (GDPR).</p>
 <p>Contact: <a href="mailto:crosswordgenz.support@gmail.com">crosswordgenz.support@gmail.com</a></p>
 
-<h2>2. Data stored only on your device</h2>
+<h2 id="device">2. Data stored only on your device</h2>
 <p>Game progress, solved words, unlocked avatars, frames and banners, settings and daily streaks are stored locally on your device and are not sent to us. Your level, XP and coin balance are also stored locally and a copy is synced to the leaderboard database described below. Uninstalling the App or clearing its data permanently deletes your local progress and we cannot restore it.</p>
-<p>When you first open the App, it creates a random player ID on your device. This ID is not linked to your name, email or phone number.</p>
+<p>When you first open the App, Firebase Authentication signs you in anonymously and creates a random account ID. This ID identifies your leaderboard entry; it is not linked to your name, email address or phone number, and we do not ask you to create an account. The App also stores a random ID on your device that is not sent to us.</p>
 
-<h2>3. Data processed by third-party services</h2>
+<h2 id="third-parties">3. Data processed by third-party services</h2>
 <table>
 <tr><th>Service</th><th>Data</th><th>Purpose</th></tr>
-<tr><td>Google Firebase Firestore</td><td>Random player ID, nickname, level, total XP, selected avatar and frame IDs, coin balance, timestamps</td><td>Leaderboard, unique nicknames and keeping your coin balance in sync. Your nickname, level, XP, avatar and frame are visible to other players; your coin balance is not shown publicly.</td></tr>
+<tr><td>Google Firebase Firestore – leaderboard</td><td>Random account ID, nickname, total XP, level, selected avatar, frame and banner IDs, region (the content pack you play, e.g. "en-US"), language code, coin balance, time of the last update</td><td>Global leaderboard and keeping your coin balance in sync</td></tr>
+<tr><td>Google Firebase Firestore – nicknames</td><td>Nickname, random account ID, date of reservation</td><td>Making sure every nickname is unique</td></tr>
+<tr><td>Google Firebase Firestore – Premium owners</td><td>Random account ID, platform (Android/iOS), product ID, nickname, date of purchase</td><td>An informational list of Premium owners, used for support (your Premium access itself comes from the store)</td></tr>
+<tr><td>Firebase Authentication</td><td>Random anonymous account ID</td><td>Identifying your leaderboard entry without an email or password</td></tr>
+<tr><td>Firebase App Check</td><td>Device integrity tokens from Google Play Integrity or Apple App Attest / DeviceCheck</td><td>Protecting the leaderboard from modified apps and abuse</td></tr>
 <tr><td>Google Analytics for Firebase</td><td>App interactions (screens, events, session length), device and OS info, app-instance ID</td><td>Understanding how the App is used and improving it</td></tr>
-<tr><td>Firebase Crashlytics</td><td>Crash logs, device model, OS version, random player ID</td><td>Finding and fixing bugs</td></tr>
-<tr><td>Google AdMob</td><td>Advertising ID, IP address, device info, ad interactions</td><td>Showing optional rewarded ads and measuring them</td></tr>
-<tr><td>Unity Ads (via AdMob mediation)</td><td>Advertising ID, IP address, device info, ad interactions</td><td>Serving rewarded ads</td></tr>
+<tr><td>Firebase Crashlytics</td><td>Crash logs, device model, OS version, a Crashlytics installation ID</td><td>Finding and fixing bugs</td></tr>
+<tr><td>Google AdMob</td><td>Advertising ID, IP address (used to estimate approximate location), device info, ad interactions</td><td>Showing optional rewarded ads and occasional ads between levels, and measuring them</td></tr>
+<tr><td>Unity Ads (via AdMob mediation)</td><td>Advertising ID, IP address, device info, ad interactions</td><td>Serving ads</td></tr>
 <tr><td>Google Play / Apple App Store</td><td>Purchase details (handled by the store)</td><td>Processing in-app purchases, in-app review prompts and update checks – we never see your payment details</td></tr>
 </table>
+<p><strong>What other players see:</strong> your nickname, avatar, frame, banner, region flag (shown next to your nickname), level and XP on the leaderboard. Your coin balance, account ID and language code are not shown to other players.</p>
 <p>Privacy policies: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://firebase.google.com/support/privacy">Firebase</a> · <a href="https://unity.com/legal/privacy-policy">Unity</a> · <a href="https://www.apple.com/legal/privacy/">Apple</a></p>
 <p>We do <strong>not</strong> collect your name, email, precise location, contacts, photos, camera or microphone input, or health data. The App does not use AI to process personal data.</p>
 
-<h2>4. Legal bases (GDPR)</h2>
+<h2 id="legal-bases">4. Legal bases (GDPR)</h2>
 <ul>
-<li><strong>Consent</strong> – personalized ads and analytics, where required. On iOS you choose this in the App Tracking Transparency prompt; ads may still be shown, but non-personalized.</li>
-<li><strong>Legitimate interest</strong> – crash reporting, security and keeping the leaderboard fair.</li>
-<li><strong>Performance of a contract</strong> – providing the game and in-app purchases you request.</li>
+<li><strong>Consent</strong> – personalized ads, storing and accessing information on your device for advertising and measurement, and Google Analytics where consent is required (see <a href="#choices">section 5</a>). You can withdraw consent at any time; this does not affect processing before the withdrawal.</li>
+<li><strong>Legitimate interest</strong> – crash reporting, security (App Check) and keeping the leaderboard fair.</li>
+<li><strong>Performance of a contract</strong> – providing the game, the leaderboard and in-app purchases you request.</li>
 </ul>
 
-<h2>5. International transfers</h2>
+<h2 id="choices">5. Consent and your privacy choices</h2>
+<p><strong>EEA, UK and Switzerland.</strong> When you first open the App, we show Google's consent form (Google User Messaging Platform, using the IAB Transparency &amp; Consent Framework). You can accept, or choose "Manage options" to decide which purposes and partners you allow. Your choice is passed to Google AdMob, Google Analytics for Firebase (Google Consent Mode) and Unity Ads. Ads are requested only after the consent form has been answered; if you do not consent to personalized ads, you may still see non-personalized or limited ads. Until you answer the form, Google Analytics runs in its privacy-preserving "consent denied" mode.</p>
+<p><strong>iOS – App Tracking Transparency.</strong> On iOS the App also asks for permission to track you across apps and websites owned by other companies (App Tracking Transparency). If you choose "Ask App Not to Track", ads may still be shown, but they are non-personalized. Your answer does not affect gameplay in any way.</p>
+<p><strong>How to change or withdraw your choice.</strong></p>
+<ul>
+<li>In the App: <strong>Settings → Privacy choices</strong> opens Google's form again, where you can change or withdraw your consent at any time. This button is shown where privacy laws require it (for example in the EEA, the UK, Switzerland and US states with privacy laws, see <a href="#us-rights">section 10</a>).</li>
+<li>On iPhone/iPad: <strong>Settings → Privacy &amp; Security → Tracking</strong>.</li>
+<li>On Android: <strong>Settings → Privacy → Ads</strong> (or <strong>Google → Ads</strong>), where you can reset or delete your advertising ID.</li>
+</ul>
+
+<h2 id="transfers">6. International transfers</h2>
 <p>Google and Unity may process data outside the European Economic Area, including in the United States, under the EU–US Data Privacy Framework and/or Standard Contractual Clauses.</p>
 
-<h2>6. Retention</h2>
+<h2 id="retention">7. Retention</h2>
 <p>Leaderboard entries are kept while the leaderboard exists or until you ask us to delete them. Analytics and crash data are kept according to Google's default retention periods (up to 14 months for analytics, 90 days for crash reports).</p>
 
-<h2>7. Children</h2>
+<h2 id="children">8. Children</h2>
 <p>The App is intended for users aged 13 and over. It is not directed to children under 13 and we do not knowingly collect their data. If you are under 16 (or the age of digital consent in your country), please use the App with the consent of a parent or guardian. If you believe a child under 13 has provided data, contact us and we will delete it.</p>
 
-<h2>8. Your rights</h2>
-<p>Depending on where you live (for example under the GDPR or the California Consumer Privacy Act), you have the right to access, correct, delete, restrict or object to the processing of your data, to data portability, and to withdraw consent at any time. We do not sell or share personal data for cross-context behavioral advertising beyond the ad services listed above. You can reset or limit your Advertising ID in your device settings. EU users may lodge a complaint with their local data protection authority (in Poland: UODO, uodo.gov.pl).</p>
+<h2 id="rights">9. Your rights</h2>
+<p>Depending on where you live (for example under the GDPR), you have the right to access, correct, delete, restrict or object to the processing of your data, to data portability, and to withdraw consent at any time. You can reset or limit your Advertising ID in your device settings. EU users may lodge a complaint with their local data protection authority (in Poland: UODO, uodo.gov.pl). US residents: see <a href="#us-rights">section 10</a>.</p>
 
-<h2>9. Deleting your data</h2>
+<h2 id="us-rights">10. Your US state privacy rights</h2>
+<p>This section applies to residents of California (CCPA/CPRA), Virginia, Colorado, Connecticut, Utah, Texas, Oregon and other US states with comprehensive privacy laws.</p>
+<p><strong>Categories of personal information we collect</strong> (see the table in <a href="#third-parties">section 3</a>):</p>
+<ul>
+<li><strong>Identifiers</strong> – random account ID, app-instance ID, advertising ID, IP address, nickname;</li>
+<li><strong>Internet or other electronic activity</strong> – how you use the App, ad interactions, crash logs, device and OS info;</li>
+<li><strong>Approximate location</strong> – estimated from your IP address by our ad partners (we do not collect precise location);</li>
+<li><strong>Commercial information</strong> – in-app purchase records (product and date; payments are handled by Apple/Google);</li>
+<li><strong>Game data</strong> – XP, level, coin balance, selected cosmetics and region.</li>
+</ul>
+<p><strong>Sources:</strong> you (for example your nickname), your device and the App, and our service providers listed in section 3. <strong>Purposes:</strong> providing the game and the leaderboard, analytics, fixing bugs, security, processing purchases and showing ads.</p>
+<p><strong>Sale and sharing.</strong> We do not sell your personal information for money. However, the App shares identifiers (such as the advertising ID and IP address) and ad interaction data with our advertising partners Google AdMob and Unity Ads so they can show personalized ads. Under some state laws this may be considered a "sale", "sharing" or "targeted advertising".</p>
+<p><strong>Do Not Sell or Share My Personal Information / opt out of targeted advertising:</strong></p>
+<ul>
+<li>In the App: <strong>Settings → Privacy choices</strong>, then choose the option not to sell or share your data in Google's form for US states (shown where required);</li>
+<li>On iPhone/iPad: <strong>Settings → Privacy &amp; Security → Tracking</strong> – turn off "Allow Apps to Request to Track" or tracking for this App;</li>
+<li>On Android: <strong>Settings → Privacy → Ads</strong> – delete your advertising ID.</li>
+</ul>
+<p><strong>Your rights.</strong> Depending on your state, you have the right to know and access the personal information we hold about you, to delete it, to correct it, to receive it in a portable format, and to opt out of the sale or sharing of your personal information and of targeted advertising. We will not discriminate against you for using these rights (you get the same game, prices and features). Where your state's law provides it, you may appeal our decision on your request by replying to our answer with the subject "Appeal"; if we deny the appeal, you may contact your state attorney general.</p>
+<p><strong>How to make a request.</strong> Email <a href="mailto:crosswordgenz.support@gmail.com">crosswordgenz.support@gmail.com</a> and include your in-game nickname. Because we do not know your name or email, we verify a request by matching the nickname and, if needed, asking you to confirm details only the player can see in the App. An authorized agent may make a request on your behalf with your written permission. We respond within 45 days (this can be extended once by another 45 days where the law allows, and we will tell you if so).</p>
+<p><strong>Minors.</strong> The App is intended for users aged 13 and over (see <a href="#children">section 8</a>). We do not knowingly sell or share the personal information of consumers under 16.</p>
+
+<h2 id="deletion">11. Deleting your data</h2>
 <p>Email <a href="mailto:crosswordgenz.support@gmail.com?subject=Data%20Deletion%20Request">crosswordgenz.support@gmail.com</a> with the subject "Data Deletion Request" and your in-game nickname. We will delete your leaderboard entry, nickname and synced coin balance within 30 days.</p>
 
-<h2>10. Changes</h2>
+<h2 id="changes">12. Changes</h2>
 <p>We may update this policy. The new version will be posted on this page with an updated date.</p>
 </main></body></html>
